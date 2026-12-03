@@ -61,6 +61,16 @@ body {
   color: var(--text);
 }
 
+/* Hide the page's side scrollbar; pages still scroll with the mouse wheel, touchpad and keyboard. */
+html,
+body {
+  scrollbar-width: none;
+}
+html::-webkit-scrollbar,
+body::-webkit-scrollbar {
+  display: none;
+}
+
 /* Interaction affordances (R-39): Tailwind preflight resets the button cursor. */
 a[href],
 button:not(:disabled),
